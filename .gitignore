@@ -1,0 +1,68 @@
+
+## .gitignore
+
+```gitignore
+# Log archive directories
+log_archives/
+archive_log.txt
+*.tar.gz
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+.project
+.classpath
+.settings/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Log files
+*.log
+!archive_log.txt  # Exclui apenas o arquivo de log do projeto
+
+# Script specific
+*.sh~
+log-archive.sh.bak
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Script outputs
+output/
+results/
+
+# System files
+*.pid
+*.lock
+
+# Archive directories (customizable)
+/archives/
+/backups/
+/archive/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Executable permissions (optional)
+# *.sh - Descomente se quiser ignorar scripts shell
